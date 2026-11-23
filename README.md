@@ -1,5 +1,7 @@
 ---
-description: From uncertain software ideas to production, with technical risks tested early.
+description: >-
+  Taking responsibility for turning an uncertain business need into software
+  people can safely depend on.
 icon: shapes
 layout:
   width: default
@@ -23,40 +25,45 @@ layout:
     visible: true
 ---
 
-# Build
+# What I Do
 
-Milaforge helps teams turn uncertain software ideas into production-ready products through hands-on engineering. I build in small, useful steps, test key assumptions, and make decisions that account for correctness, security, and reliability.
+> Bring me the customer problem, the unreliable system, or the launch that needs a clear path forward.
+>
+> @_Mila_
 
-[Talk about your project →](build/contact.md)
+Assuming you are a founder or hiring leader, that means:&#x20;
 
-## Build
+> _“I can give Mila a problem, and he can help decide what matters, build the solution, and stay responsible for whether it works.”_
 
-### BugDasht — security workflows in customer use
+[Discuss your problem →](what-i-do/contact.md)
 
-**Production · Lead backend engineer**
+I work across product, backend, infrastructure, and security to:
 
-Companies needed a way to run bug-bounty programs; the workflows were still undefined. I shaped the scope with the founder and early users, then built the backend and operating foundation around permissions, payments, and auditable records. The platform reached customer use in about eight months and continued operating beyond launch.
+* **Clarify the decision.** Identify what matters, challenge unnecessary work, and make tradeoffs explicit.
+* **Build what earns its place.** Keep the solution focused, maintainable, and proportionate to the problem.
+* **Prepare for real use.** Consider failure, recovery, access, and visibility before customers depend on the system.
+* **Stay involved after launch.** Follow through on how the product behaves in practice.
 
-[Read the case study →](case-studies/built-from-zero/bugdasht.md)
+### Experience behind the approach
 
-## Improve
+At [**BugDasht**](case-studies/built-from-zero/bugdasht.md), I built a security-sensitive product from scratch, owned its backend, database, and infrastructure, and supported it beyond launch into real customer use.
 
-### Revision — more realtime capacity on the same budget
+At [**Revision**](./#revision-more-realtime-capacity-on-the-same-budget), I worked on improving production reliability and scaling backend capacity as usage grew.
 
-**Production · Lead backend engineer**
+At [**VENT Finance**](case-studies/improved/from-7-000-transactions-to-zero.md), I worked on security-sensitive financial systems and reduced infrastructure costs through simplification and right-sizing.
 
-Peak-time failures had no reliable trigger. I built a load harness, reproduced a race condition, and redesigned the affected state access. With that failure resolved under the same test load, I used the harness to compare transports. A roughly 10× capacity gain in the benchmark justified migrating the realtime backend.
+These experiences shape the question I bring to every project:
 
-[Read the case study →](case-studies/improved/10-capacity-at-the-same-cost.md)
+> What needs to be true for people to depend on this?
 
-## Secure
+### AI accelerates my work. I remain accountable for it.
 
-### rust-libp2p — a memory-exhaustion flaw disclosed and patched
+I use _AI_ daily to explore solutions, implement changes, and strengthen review loops. My responsibility includes checking the output, understanding the tradeoffs, and verifying that the result serves the business.
 
-**Released library · Security research**
+You get a hands-on engineer who can explain the decisions and carry them through delivery.
 
-Could valid network requests exhaust server memory? I reproduced unbounded pagination-state growth and reported it privately. The finding led to a public advisory; maintainers bounded cookie storage in the patched release.
+### Let’s talk about what needs to work
 
-[Read the case study →](rust/security-research-and-auditing.md)
+Building something new, preparing for launch, or dealing with a system that has become difficult to trust?
 
-[All case studies →](case-studies/README.md)
+[Contact me](what-i-do/contact.md): tell me what you’re building and where you need help.
