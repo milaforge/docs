@@ -1,7 +1,7 @@
 ---
 description: >-
-  Taking responsibility for turning an uncertain business need into software
-  people can safely depend on.
+  Build something that can support your ambitions, earn your customers' trust,
+  and grow without becoming a burden to your business.
 icon: shapes
 layout:
   width: default
@@ -25,45 +25,74 @@ layout:
     visible: true
 ---
 
-# What I Do
+# Make promises your product can keep
 
-> Bring me the customer problem, the unreliable system, or the launch that needs a clear path forward.
->
-> @_Mila_
+[Tell me what you're building →](make-promises-your-product-can-keep/contact.md)
 
-Assuming you are a founder or hiring leader, that means:&#x20;
+***
 
-> _“I can give Mila a problem, and he can help decide what matters, build the solution, and stay responsible for whether it works.”_
+HOW I THINK
 
-[Discuss your problem →](what-i-do/contact.md)
+**Working is only the beginning.**
 
-I work across product, backend, infrastructure, and security to:
+A feature can work exactly as requested and still leave the real problem unsolved.
 
-* **Clarify the decision.** Identify what matters, challenge unnecessary work, and make tradeoffs explicit.
-* **Build what earns its place.** Keep the solution focused, maintainable, and proportionate to the problem.
-* **Prepare for real use.** Consider failure, recovery, access, and visibility before customers depend on the system.
-* **Stay involved after launch.** Follow through on how the product behaves in practice.
+That's why I question the brief before accepting the solution. Sometimes the answer is more engineering. Sometimes it's considerably less.
 
-### Experience behind the approach
+What matters is what becomes possible for the people depending on it.
 
-At [**BugDasht**](case-studies/built-from-zero/bugdasht.md), I built a security-sensitive product from scratch, owned its backend, database, and infrastructure, and supported it beyond launch into real customer use.
+***
 
-At [**Revision**](./#revision-more-realtime-capacity-on-the-same-budget), I worked on improving production reliability and scaling backend capacity as usage grew.
+WHAT THAT THINKING MAKES POSSIBLE
 
-At [**VENT Finance**](case-studies/improved/from-7-000-transactions-to-zero.md), I worked on security-sensitive financial systems and reduced infrastructure costs through simplification and right-sizing.
+{% columns %}
+{% column width="50%" valign="middle" %}
+VENT FINANCE
 
-These experiences shape the question I bring to every project:
+## **48h → 1h**
 
-> What needs to be true for people to depend on this?
+A shorter reserved preparation window for allocations.
+{% endcolumn %}
 
-### AI accelerates my work. I remain accountable for it.
+{% column width="50%" valign="middle" %}
+REVISION
 
-I use _AI_ daily to explore solutions, implement changes, and strengthen review loops. My responsibility includes checking the output, understanding the tradeoffs, and verifying that the result serves the business.
+## **65% → 92%**
 
-You get a hands-on engineer who can explain the decisions and carry them through delivery.
+Crash-free sessions, reaching as high as 92%.
+{% endcolumn %}
+{% endcolumns %}
 
-### Let’s talk about what needs to work
+{% columns %}
+{% column width="50%" %}
+BUGDASHT
 
-Building something new, preparing for launch, or dealing with a system that has become difficult to trust?
+## **From zero to customer use**
 
-[Contact me](what-i-do/contact.md): tell me what you’re building and where you need help.
+A bounty platform with permissions and traceable actions.
+{% endcolumn %}
+
+{% column width="50%" %}
+REVISION
+
+## **10×**
+
+Capacity in a benchmark on the same server budget.
+{% endcolumn %}
+{% endcolumns %}
+
+***
+
+THE PERSON BEHIND THE WORK
+
+## **Curiosity before certainty.**
+
+I'm Milad. I want to understand why something works, what makes it necessary, and what would make it better.
+
+Then I build the answer.
+
+***
+
+## **What do you want to make possible?**
+
+[**Start a conversation →**](make-promises-your-product-can-keep/contact.md)

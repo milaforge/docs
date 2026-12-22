@@ -1,8 +1,8 @@
 # Table of contents
 
-* [What I Do](README.md)
-  * [Contact](what-i-do/contact.md)
-  * [About](what-i-do/about.md)
+* [Make promises your product can keep](README.md)
+  * [Contact](make-promises-your-product-can-keep/contact.md)
+  * [About](make-promises-your-product-can-keep/about.md)
 * [Case Studies](case-studies/README.md)
   * [Built from Zero](case-studies/built-from-zero/README.md)
     * [BugDasht](case-studies/built-from-zero/bugdasht.md)
